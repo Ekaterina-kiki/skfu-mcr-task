@@ -1,0 +1,85 @@
+TAP version 13
+# Subtest: example insertionSort
+ok 1 - example insertionSort
+  ---
+  duration_ms: 2.9957
+  type: 'test'
+  ...
+# Subtest: example insertionSort does not mutate the source array
+ok 2 - example insertionSort does not mutate the source array
+  ---
+  duration_ms: 0.3458
+  type: 'test'
+  ...
+# Subtest: task-optional-00 factorial
+ok 3 - task-optional-00 factorial
+  ---
+  duration_ms: 1.8887
+  type: 'test'
+  ...
+# Subtest: task-optional-01 fibonacci
+ok 4 - task-optional-01 fibonacci
+  ---
+  duration_ms: 0.4024
+  type: 'test'
+  ...
+# Subtest: task-optional-02 isFalsy
+ok 5 - task-optional-02 isFalsy
+  ---
+  duration_ms: 0.4747
+  type: 'test'
+  ...
+# Subtest: task-optional-03 palindrome
+ok 6 - task-optional-03 palindrome
+  ---
+  duration_ms: 2.1985
+  type: 'test'
+  ...
+# Subtest: task-optional-04 keepRepeated
+ok 7 - task-optional-04 keepRepeated
+  ---
+  duration_ms: 0.5751
+  type: 'test'
+  ...
+# Subtest: task-optional-05 uniqueChars
+ok 8 - task-optional-05 uniqueChars
+  ---
+  duration_ms: 0.4066
+  type: 'test'
+  ...
+# file:///C:/Users/ASUS/skfu-mcr-task/tasks/required.js:40
+# notepad C:/Users/ASUS/skfu-mcp-task/tasks/optional.js
+#         ^
+# SyntaxError: Unexpected identifier 'C'
+#     at compileSourceTextModule (node:internal/modules/esm/utils:319:16)
+#     at ModuleLoader.moduleStrategy (node:internal/modules/esm/translators:89:18)
+#     at \#translate (node:internal/modules/esm/loader:438:20)
+#     at afterLoad (node:internal/modules/esm/loader:506:29)
+#     at ModuleLoader.loadAndTranslate (node:internal/modules/esm/loader:511:12)
+#     at \#getOrCreateModuleJobAfterResolve (node:internal/modules/esm/loader:564:36)
+#     at afterResolve (node:internal/modules/esm/loader:611:52)
+#     at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:617:12)
+#     at ModuleJob.syncLink (node:internal/modules/esm/module_job:276:33)
+#     at ModuleJob.link (node:internal/modules/esm/module_job:381:17)
+# Node.js v24.21.0
+# Subtest: __test__\\required.test.js
+not ok 3 - __test__\\required.test.js
+  ---
+  duration_ms: 129.0548
+  type: 'test'
+  location: 'C:\\Users\\ASUS\\skfu-mcr-task\\__test__\\required.test.js:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 8
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 220.795
